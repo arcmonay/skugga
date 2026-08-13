@@ -15,7 +15,7 @@ const categoryVisual: Record<string, string> = {
   commercial: "/media/catalog/office-glass.jpg",
   shutters: "/media/catalog/wood-shutters.jpg",
   hardware: "/media/catalog/luxury-track.jpg",
-  trade: "/media/trade.jpg",
+  installation: "/media/trade.jpg",
   acoustic: "/media/catalog/restaurant.jpg",
 };
 
@@ -71,10 +71,10 @@ export default function Home() {
           </Link>
         ))}
         <Link href="/trade" className="bay">
-          <Image src="/media/trade.jpg" alt="Trade installation" width={800} height={600} />
+          <Image src="/media/catalog/office-glass.jpg" alt="Commercial glass for trade partners" width={800} height={600} />
           <div className="bay-copy">
             <em>Partners</em>
-            <strong>Trade Supplies</strong>
+            <strong>Trade Program</strong>
             <p className="card-desc">Installers, designers, and builders — quote a floor, not a guess.</p>
           </div>
         </Link>

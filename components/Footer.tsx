@@ -15,6 +15,7 @@ export function Footer() {
         <Link href="/departments/film">Window film</Link>
         <Link href="/departments/exterior">Exterior</Link>
         <Link href="/departments/motorization">Motorization</Link>
+        <Link href="/departments/installation">Installation equipment</Link>
       </div>
       <div>
         <strong>Rooms</strong>

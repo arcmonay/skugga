@@ -14,7 +14,7 @@ const shop = [
   { href: "/departments/exterior", label: "Exterior Shading" },
   { href: "/departments/screens", label: "Screens" },
   { href: "/departments/motorization", label: "Motorization" },
-  { href: "/departments/trade", label: "Trade Supplies" },
+  { href: "/departments/installation", label: "Installation Equipment" },
   { href: "/shop?sort=featured", label: "Best Sellers" },
 ];
 

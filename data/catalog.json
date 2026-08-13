@@ -1,6 +1,6 @@
 {
   "brand": "Skugga",
-  "generatedAt": "2026-08-13T01:00:58.160Z",
+  "generatedAt": "2026-08-13T01:07:33.877Z",
   "collections": [
     {
       "handle": "blinds",
@@ -63,10 +63,10 @@
       "description": "Rods, recessed tracks, and ceiling systems shown with the drapery they carry."
     },
     {
-      "handle": "trade",
-      "title": "Trade Supplies",
+      "handle": "installation",
+      "title": "Installation Equipment",
       "bay": "11",
-      "description": "Field tools, brackets, and consumables for installers who reorder."
+      "description": "Measuring kits, mounting hardware, ladders-side tools, fasteners, and field equipment for putting treatments on the wall."
     },
     {
       "handle": "acoustic",
@@ -176,7 +176,8 @@
       "complementaryTags": [
         "shades",
         "drapery",
-        "film"
+        "film",
+        "installation"
       ],
       "image": "/media/catalog/fjord-venetian.jpg"
     },
@@ -277,7 +278,8 @@
       ],
       "complementaryTags": [
         "film",
-        "shades"
+        "shades",
+        "installation"
       ],
       "image": "/media/catalog/lite-mini.jpg"
     },
@@ -486,7 +488,8 @@
       "complementaryTags": [
         "drapery",
         "motorization",
-        "blinds"
+        "blinds",
+        "installation"
       ],
       "image": "/media/catalog/linea-roller.jpg"
     },
@@ -2243,7 +2246,7 @@
     },
     {
       "id": "sk-022",
-      "handle": "skugga-installer-tool-kit-22",
+      "handle": "skugga-installation-tool-kit-22",
       "currency": "USD",
       "sku": "SK-0022",
       "brand": "Skugga",
@@ -2274,11 +2277,11 @@
           "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
         }
       ],
-      "title": "Skugga Installer Tool Kit",
-      "description": "A job-site still of a technician at metal assembly. This SKU is the field pouch — tape, level, bits — not a finished window covering.",
-      "collection": "trade",
+      "title": "Skugga Installation Tool Kit",
+      "description": "A job-site still of a technician at metal assembly. This SKU is the field kit — tape, level, driver bits, and a canvas pouch — not a finished window covering.",
+      "collection": "installation",
       "price": 78,
-      "productType": "Installation tools",
+      "productType": "Installation equipment",
       "material": "Steel / wood",
       "color": "Natural",
       "lightControl": "adjustable",
@@ -2303,9 +2306,9 @@
         "Installers"
       ],
       "benefits": [
-        "Built for reorder",
+        "Built for the van, not a one-time consumer kit",
         "Replacement bits stocked",
-        "The drill in related photos is not this SKU"
+        "The drill in the photo is not this SKU"
       ],
       "included": [
         "Pouch",
@@ -2313,7 +2316,7 @@
         "Level",
         "Driver bits"
       ],
-      "highlight": "Measuring and install tools for repeat trade orders",
+      "highlight": "Field tools for hanging blinds, shades, and tracks",
       "dimensions": "Pouch 14 × 9 in",
       "baseWidth": 14,
       "baseHeight": 9,
@@ -2328,11 +2331,11 @@
         "N/A"
       ],
       "tags": [
-        "trade",
+        "installation",
         "tools",
+        "equipment",
         "measuring",
-        "installers",
-        "parts"
+        "installers"
       ],
       "complementaryTags": [
         "hardware",
@@ -2343,9 +2346,208 @@
     },
     {
       "id": "sk-023",
-      "handle": "skugga-acoustic-partition-screen-23",
+      "handle": "skugga-measuring-kit-23",
       "currency": "USD",
       "sku": "SK-0023",
+      "brand": "Skugga",
+      "financing": false,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": false,
+      "monthly": 12,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 45,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Standard sizes ship as listed. Custom widths can be quoted."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "This listing is manual. See Motorization for glass-wall and roller systems that photograph with motors in mind."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Measuring Kit",
+      "description": "A workshop close-up of precision metalwork. This SKU is the measuring kit — steel tape, notepad card, and a small level — for inside- and outside-mount openings.",
+      "collection": "installation",
+      "price": 42,
+      "productType": "Measuring equipment",
+      "material": "Steel",
+      "color": "Silver",
+      "lightControl": "adjustable",
+      "privacy": "low",
+      "insulation": false,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": false,
+      "indoorOutdoor": "both",
+      "useCase": "both",
+      "mountType": "N/A",
+      "madeToMeasure": false,
+      "audiences": [
+        "Installers",
+        "Homeowners"
+      ],
+      "applications": [
+        "Site measure",
+        "Made-to-measure orders"
+      ],
+      "intendedUsers": [
+        "Installers",
+        "Homeowners"
+      ],
+      "benefits": [
+        "Pairs with the measuring guide",
+        "Not a laser scanner",
+        "Reorder for crews"
+      ],
+      "included": [
+        "Steel tape",
+        "Level",
+        "Opening card"
+      ],
+      "highlight": "Tape and level for three widths and three heights",
+      "dimensions": "Tape 25 ft",
+      "baseWidth": 3,
+      "baseHeight": 1,
+      "pricePerSqFt": 42,
+      "fabrics": [
+        "N/A"
+      ],
+      "opennessOptions": [
+        "N/A"
+      ],
+      "controlMethods": [
+        "N/A"
+      ],
+      "tags": [
+        "installation",
+        "measuring",
+        "tools",
+        "equipment"
+      ],
+      "complementaryTags": [
+        "blinds",
+        "shades",
+        "drapery"
+      ],
+      "image": "/media/catalog/tools.jpg"
+    },
+    {
+      "id": "sk-024",
+      "handle": "skugga-mounting-hardware-pack-24",
+      "currency": "USD",
+      "sku": "SK-0024",
+      "brand": "Skugga",
+      "financing": false,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": false,
+      "trending": false,
+      "monthly": 12,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 26,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Standard sizes ship as listed. Custom widths can be quoted."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "This listing is manual. See Motorization for glass-wall and roller systems that photograph with motors in mind."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Mounting Hardware Pack",
+      "description": "Brackets, anchors, and screws for inside- and outside-mount blinds and shades. The listing photo is the same workshop as the measuring kit — this is the consumable pack.",
+      "collection": "installation",
+      "price": 24,
+      "productType": "Mounting hardware",
+      "material": "Steel",
+      "color": "White",
+      "lightControl": "adjustable",
+      "privacy": "low",
+      "insulation": false,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": false,
+      "indoorOutdoor": "indoor",
+      "useCase": "professional",
+      "mountType": "Inside or outside",
+      "madeToMeasure": false,
+      "audiences": [
+        "Installers",
+        "Property managers"
+      ],
+      "applications": [
+        "New install",
+        "Service"
+      ],
+      "intendedUsers": [
+        "Installers"
+      ],
+      "benefits": [
+        "Case quantities on the quote form",
+        "Match finish when you reorder",
+        "Not a decorative rod"
+      ],
+      "included": [
+        "Brackets",
+        "Anchors",
+        "Screws"
+      ],
+      "highlight": "Brackets, anchors, and fasteners for the install",
+      "dimensions": "Pack of 10 bracket sets",
+      "baseWidth": 4,
+      "baseHeight": 2,
+      "pricePerSqFt": 24,
+      "fabrics": [
+        "N/A"
+      ],
+      "opennessOptions": [
+        "N/A"
+      ],
+      "controlMethods": [
+        "N/A"
+      ],
+      "tags": [
+        "installation",
+        "brackets",
+        "fasteners",
+        "screws",
+        "anchors",
+        "equipment"
+      ],
+      "complementaryTags": [
+        "blinds",
+        "shades",
+        "hardware"
+      ],
+      "image": "/media/catalog/tools.jpg"
+    },
+    {
+      "id": "sk-025",
+      "handle": "skugga-acoustic-partition-screen-25",
+      "currency": "USD",
+      "sku": "SK-0025",
       "brand": "Skugga",
       "financing": true,
       "quoteOnly": true,
@@ -2442,10 +2644,10 @@
       "image": "/media/catalog/restaurant.jpg"
     },
     {
-      "id": "sk-024",
-      "handle": "skugga-clinic-privacy-film-24",
+      "id": "sk-026",
+      "handle": "skugga-clinic-privacy-film-26",
       "currency": "USD",
-      "sku": "SK-0024",
+      "sku": "SK-0026",
       "brand": "Skugga",
       "financing": false,
       "quoteOnly": false,

@@ -49,7 +49,8 @@ export function getComplementary(product: Product, limit = 4): Product[] {
       if (p.motorizationAvailable && product.collection !== "motorization") score += 1;
       if (product.collection === "drapery" && p.collection === "hardware") score += 4;
       if (product.collection === "shades" && p.collection === "motorization") score += 4;
-      if (product.collection === "blinds" && p.collection === "trade") score += 2;
+      if (product.collection === "blinds" && p.collection === "installation") score += 2;
+      if (product.collection === "shades" && p.collection === "installation") score += 2;
       if (product.collection === "exterior" && p.collection === "motorization") score += 3;
       return { p, score };
     })
