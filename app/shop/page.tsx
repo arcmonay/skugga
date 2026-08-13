@@ -40,10 +40,10 @@ export default async function ShopPage({ searchParams }: Props) {
         <ShopFilters collections={getCollections()} />
       </Suspense>
       <div className="section" style={{ paddingTop: "1.5rem" }}>
-        <p className="kicker">Showroom</p>
+        <p className="kicker">Plate catalog</p>
         <h1 className="display text-4xl mb-2">Window coverings</h1>
         <p className="lede mb-8">
-          {products.length} listings. Each photo is the treatment or the opening it belongs to — not a stretched factory thumbnail.
+          {products.length} plates. Each photograph is the treatment or the opening it belongs to — measured light, not a factory thumbnail.
         </p>
         <ProductGrid products={products} />
       </div>

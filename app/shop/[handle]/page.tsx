@@ -30,9 +30,24 @@ export default async function ProductPage({ params }: PageProps<"/shop/[handle]"
       <article className="pdp">
         <div className="pdp-gallery">
           <ProductVisual product={product} priority />
+          <div className="pdp-lightbar" aria-label="Light and privacy">
+            <div>
+              <strong>Light</strong>
+              <span>{product.lightControl}</span>
+            </div>
+            <div>
+              <strong>Privacy</strong>
+              <span>{product.privacy}</span>
+            </div>
+            <div>
+              <strong>Measure</strong>
+              <span>{product.madeToMeasure ? "Made to measure" : "Standard size"}</span>
+            </div>
+          </div>
         </div>
         <div className="spec-rail">
           <p className="kicker">
+            Plate ·{" "}
             {collection ? (
               <Link href={`/departments/${collection.handle}`}>{collection.title}</Link>
             ) : (
@@ -66,6 +81,12 @@ export default async function ProductPage({ params }: PageProps<"/shop/[handle]"
       </article>
 
       <div className="prose-block">
+        <h2>Configure this opening</h2>
+        <p>
+          Width, height, fabric, and mount live in the rail above. Configured price
+          scales from the photographed base size when the treatment is made to measure.
+          Motorization is optional where noted — electrical work is a licensed trade you hire.
+        </p>
         <h2>Is this right for this opening?</h2>
         <p>
           This {product.productType.toLowerCase()} is specified for {product.intendedUsers.join(", ").toLowerCase()}. Typical rooms: {product.audiences.join(", ")}. The catalog photo is this treatment or this glass — not a generic lifestyle collage.
@@ -101,7 +122,7 @@ export default async function ProductPage({ params }: PageProps<"/shop/[handle]"
       {related.length ? (
         <section className="section">
           <div className="section-head">
-            <h2 className="display text-3xl">Complementary treatments</h2>
+            <h2 className="display text-3xl">Complementary plates</h2>
           </div>
           <ProductGrid products={related} />
         </section>

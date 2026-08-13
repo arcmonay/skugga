@@ -127,7 +127,7 @@ export function Configurator({
           </select>
         </label>
       ) : null}
-      <p className="col-span-full text-sm text-[var(--muted)]">
+      <p className="col-span-full text-sm text-[var(--mute)]">
         Configured price {formatMoney(price)}
         {product.madeToMeasure ? " · scales with area from the listed base size" : ""}.
       </p>

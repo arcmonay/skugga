@@ -5,43 +5,61 @@ import { formatMoney } from "@/lib/products";
 import { monthlyLabel } from "@/lib/finance";
 import type { Product } from "@/lib/types";
 
-export function ProductCard({ product }: { product: Product }) {
+export function ProductCard({
+  product,
+  index = 0,
+}: {
+  product: Product;
+  index?: number;
+}) {
+  const plate = String(index + 1).padStart(2, "0");
+
   return (
-    <Link href={`/shop/${product.handle}`} className="card">
-      <QuickAdd product={product} />
-      {product.motorized || product.motorizationAvailable ? (
-        <span className="flag">Motorization</span>
-      ) : null}
-      <ProductVisual product={product} />
-      <div className="card-body">
-        <p className="kicker">{product.productType}</p>
-        <p className="card-name mt-1">{product.title.replace("Skugga ", "")}</p>
-        <p className="card-desc">{product.highlight}</p>
-        <div className="ticket">
-          {product.quoteOnly ? (
-            <strong>Request a quote</strong>
-          ) : (
-            <>
-              <strong>{formatMoney(product.price)}</strong>
-              <span>
-                {product.financing ? `${monthlyLabel(product.monthly)} · ` : ""}
-                {product.madeToMeasure ? "Made to measure · " : ""}
-                {product.inStock ? "In stock" : "Built to order"} · {product.warrantyYears} yr limited warranty
-              </span>
-              <span className="block mt-1">Reviews: placeholder — none published yet</span>
-            </>
-          )}
+    <Link href={`/shop/${product.handle}`} className="plate">
+      <div className="plate-frame">
+        <QuickAdd product={product} />
+        {product.motorized || product.motorizationAvailable ? (
+          <span className="flag">Motorization</span>
+        ) : null}
+        <ProductVisual product={product} />
+      </div>
+      <div className="plate-caption">
+        <span className="plate-no">{plate}</span>
+        <div>
+          <p className="kicker">{product.productType}</p>
+          <p className="plate-name mt-1">{product.title.replace("Skugga ", "")}</p>
+          <p className="plate-desc">{product.highlight}</p>
+          <div className="plate-price">
+            {product.quoteOnly ? (
+              <strong>Request a quote</strong>
+            ) : (
+              <>
+                <strong>{formatMoney(product.price)}</strong>
+                <span>
+                  {product.financing ? `${monthlyLabel(product.monthly)} · ` : ""}
+                  {product.madeToMeasure ? "Made to measure · " : ""}
+                  {product.lightControl} · {product.privacy}
+                </span>
+              </>
+            )}
+          </div>
         </div>
       </div>
     </Link>
   );
 }
 
-export function ProductGrid({ products }: { products: Product[] }) {
+export function ProductGrid({
+  products,
+  dense = false,
+}: {
+  products: Product[];
+  dense?: boolean;
+}) {
   return (
-    <div className="grid-4">
-      {products.map((p) => (
-        <ProductCard key={p.id} product={p} />
+    <div className={dense ? "plate-grid dense" : "plate-grid"}>
+      {products.map((p, i) => (
+        <ProductCard key={p.id} product={p} index={i} />
       ))}
     </div>
   );

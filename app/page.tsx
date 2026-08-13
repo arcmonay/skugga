@@ -19,141 +19,195 @@ const categoryVisual: Record<string, string> = {
   acoustic: "/media/catalog/restaurant.jpg",
 };
 
+const journey = [
+  { n: "01", href: "/departments/blinds", title: "Blinds", dek: "Slat light, precise tilt" },
+  { n: "02", href: "/departments/shades", title: "Shades", dek: "Cloth on a quiet tube" },
+  { n: "03", href: "/departments/drapery", title: "Drapery", dek: "Soft edge for night" },
+  { n: "04", href: "/motorize", title: "Motorization", dek: "Tube, remote, circuit" },
+  { n: "05", href: "/commercial", title: "Commercial", dek: "Floors, not guesses" },
+  { n: "06", href: "/trade", title: "Trade", dek: "Installers & designers" },
+  { n: "07", href: "/departments/installation", title: "Installation", dek: "Tools for the opening" },
+];
+
 export default function Home() {
-  const departments = getCollections();
+  const departments = getCollections().slice(0, 6);
   const trending = getTrendingProducts(4);
-  const sellers = getFeaturedProducts(8);
+  const sellers = getFeaturedProducts(6);
 
   return (
     <>
-      <section className="hero">
-        <div className="hero-visual">
+      <section className="light-study" aria-label="Light study">
+        <div className="light-study-plate">
           <Image
-            src="/media/hero.jpg"
-            alt="Light-gray roller shades on black-framed glass in a Nordic living room"
+            src="/media/hero-study.jpg"
+            alt="Sunlight and window-frame shadows across a Nordic living room — architectural light study"
             fill
             priority
             sizes="100vw"
             quality={90}
           />
         </div>
-        <div className="hero-copy">
-          <p className="kicker">Skugga</p>
-          <h1>Window Coverings. Shading. Privacy. Control.</h1>
+        <div className="light-study-word">
+          <strong>Skugga</strong>
+          <span>Ljus · Skugga · Rum</span>
+        </div>
+        <div className="study-meta">
+          <p>Plate 00 · Architectural shading monograph</p>
           <p>
-            Everything you need to transform windows, control light, enhance privacy and create more comfortable spaces.
+            <Link href="/shop">Enter the catalog</Link>
+            {" · "}
+            <Link href="/measure">Measure first</Link>
           </p>
-          <div className="cta-row">
-            <Link href="/shop" className="btn btn-pine">
-              Shop Window Coverings
-            </Link>
-            <Link href="/commercial" className="btn btn-ghost light">
-              Explore Commercial Solutions
-            </Link>
-          </div>
         </div>
       </section>
 
-      <div className="bays">
-        {departments.map((d) => (
-          <Link key={d.handle} href={`/departments/${d.handle}`} className="bay">
-            <Image
-              src={categoryVisual[d.handle] || "/media/catalog/linea-roller.jpg"}
-              alt={d.title}
-              width={800}
-              height={600}
-            />
-            <div className="bay-copy">
-              <em>Bay {d.bay}</em>
-              <strong>{d.title}</strong>
-              <p className="card-desc">{d.description}</p>
-            </div>
+      <nav className="journey" aria-label="Specification path">
+        {journey.map((step) => (
+          <Link key={step.n} href={step.href}>
+            <em>{step.n}</em>
+            <strong>{step.title}</strong>
+            <span>{step.dek}</span>
           </Link>
         ))}
-        <Link href="/trade" className="bay">
-          <Image src="/media/catalog/office-glass.jpg" alt="Commercial glass for trade partners" width={800} height={600} />
-          <div className="bay-copy">
-            <em>Partners</em>
-            <strong>Trade Program</strong>
-            <p className="card-desc">Installers, designers, and builders — quote a floor, not a guess.</p>
-          </div>
-        </Link>
-        <Link href="/shop?sort=featured" className="bay">
-          <Image src="/media/catalog/luxury-track.jpg" alt="Best sellers" width={800} height={600} />
-          <div className="bay-copy">
-            <em>Showroom</em>
-            <strong>Best Sellers</strong>
-            <p className="card-desc">The treatments most often specified for glass that has to work every day.</p>
-          </div>
-        </Link>
-      </div>
+      </nav>
 
-      <section className="section">
-        <div className="section-head">
+      <section className="chapter" id="ljus">
+        <div className="chapter-head">
+          <span className="plate-no">Plate 01</span>
           <div>
-            <p className="kicker">On the floor</p>
-            <h2 className="display text-4xl">Trending Now</h2>
+            <h2>Ljus — treatments for the opening</h2>
+            <p>
+              Blinds, shades, drapery, film, and exterior fin — each photographed
+              in glass, not against a white seamless.
+            </p>
           </div>
-          <Link href="/shop?sort=trending" className="btn btn-ghost">
-            Shop trending
+          <Link href="/shop" className="chapter-link">
+            Full catalog
           </Link>
         </div>
-        <ProductGrid products={trending} />
-      </section>
-
-      <section className="section" style={{ paddingTop: 0 }}>
-        <div className="section-head">
-          <div>
-            <p className="kicker">Specified often</p>
-            <h2 className="display text-4xl">Best Sellers</h2>
-          </div>
-          <Link href="/financing" className="btn btn-ghost">
-            Flexible payment options
-          </Link>
-        </div>
-        <ProductGrid products={sellers} />
-      </section>
-
-      <section className="section" style={{ paddingTop: 0 }}>
-        <div className="section-head">
-          <div>
-            <p className="kicker">Inspiration</p>
-            <h2 className="display text-4xl">Projects</h2>
-          </div>
-          <Link href="/design" className="btn btn-ghost">
-            Design your space
-          </Link>
-        </div>
-        <div className="grid-4">
-          {projects.map((story) => (
-            <Link key={story.slug} href={`/projects/${story.slug}`} className="card">
-              <Image src={story.image} alt={story.title} width={800} height={600} className="visual" />
-              <div className="card-body">
-                <p className="kicker">{story.category}</p>
-                <p className="card-name mt-2">{story.title}</p>
-                <p className="card-desc">{story.dek}</p>
+        <div className="light-strips">
+          {departments.map((d, i) => (
+            <Link key={d.handle} href={`/departments/${d.handle}`} className="light-strip">
+              <Image
+                src={categoryVisual[d.handle] || "/media/catalog/linea-roller.jpg"}
+                alt={d.title}
+                width={900}
+                height={700}
+              />
+              <div className="light-strip-copy">
+                <em>0{i + 1}</em>
+                <strong>{d.title}</strong>
+                <p>{d.description}</p>
               </div>
             </Link>
           ))}
         </div>
       </section>
 
-      <section className="section" style={{ paddingTop: 0 }}>
-        <div className="section-head">
+      <section className="chapter" style={{ paddingTop: 0 }}>
+        <div className="chapter-head">
+          <span className="plate-no">Plate 02</span>
           <div>
-            <p className="kicker">Bundles</p>
-            <h2 className="display text-4xl">Packages</h2>
+            <h2>Studies in cloth and slat</h2>
+            <p>Trending specifications — the openings that get asked about first.</p>
           </div>
-          <Link href="/packages" className="btn btn-ghost">
+          <Link href="/shop?sort=trending" className="chapter-link">
+            Shop trending
+          </Link>
+        </div>
+        <ProductGrid products={trending} />
+      </section>
+
+      <div className="spread" id="skugga">
+        <Link href="/about" className="spread-pane">
+          <Image src="/media/chapter-ljus.jpg" alt="Layered sheer and drape in soft daylight" fill sizes="50vw" />
+          <div className="spread-copy">
+            <p className="kicker" style={{ color: "var(--oak-soft)" }}>
+              Chapter · Skugga
+            </p>
+            <h3>Shade as architecture</h3>
+            <p>
+              Swedish for shade. A house that treats light control as a building
+              detail — measured, cut, and hung for the glass it serves.
+            </p>
+          </div>
+        </Link>
+        <Link href="/projects" className="spread-pane">
+          <Image src="/media/hero.jpg" alt="Nordic living room with roller shades on black-framed glass" fill sizes="50vw" />
+          <div className="spread-copy">
+            <p className="kicker" style={{ color: "var(--oak-soft)" }}>
+              Projects
+            </p>
+            <h3>Rooms, not slogans</h3>
+            <p>
+              Editorial studies of openings we merchandise. No invented clients —
+              only the glass and the treatment in place.
+            </p>
+          </div>
+        </Link>
+      </div>
+
+      <section className="chapter">
+        <div className="chapter-head">
+          <span className="plate-no">Plate 03</span>
+          <div>
+            <h2>Often specified</h2>
+            <p>Best sellers from the showroom floor — cloth, slat, and track.</p>
+          </div>
+          <Link href="/shop?sort=featured" className="chapter-link">
+            Best sellers
+          </Link>
+        </div>
+        <ProductGrid products={sellers} dense />
+      </section>
+
+      <section className="chapter" id="rum" style={{ paddingTop: 0 }}>
+        <div className="chapter-head">
+          <span className="plate-no">Plate 04</span>
+          <div>
+            <h2>Rum — floors, suites, and trade</h2>
+            <p>
+              Commercial glass, motorized runs, packages, and partner desks.
+              Quote a floor when the opening is long.
+            </p>
+          </div>
+          <Link href="/commercial" className="chapter-link">
+            Commercial
+          </Link>
+        </div>
+        <div className="light-strips">
+          {projects.slice(0, 3).map((story, i) => (
+            <Link key={story.slug} href={`/projects/${story.slug}`} className="light-strip">
+              <Image src={story.image} alt={story.title} width={900} height={700} />
+              <div className="light-strip-copy">
+                <em>{story.category}</em>
+                <strong>{story.title}</strong>
+                <p>{story.dek}</p>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="chapter" style={{ paddingTop: 0 }}>
+        <div className="chapter-head">
+          <span className="plate-no">Plate 05</span>
+          <div>
+            <h2>Packages</h2>
+            <p>Bundled openings — living, sleep, energy, and commercial privacy.</p>
+          </div>
+          <Link href="/packages" className="chapter-link">
             All packages
           </Link>
         </div>
         <div className="grid-4">
-          {packages.map((pack) => (
+          {packages.slice(0, 3).map((pack, i) => (
             <Link key={pack.slug} href={`/packages/${pack.slug}`} className="card">
-              <Image src={pack.image} alt={pack.title} width={800} height={600} className="visual" />
+              <Image src={pack.image} alt={pack.title} width={800} height={1000} className="visual" />
               <div className="card-body">
-                <p className="kicker">{pack.audience}</p>
+                <p className="kicker">
+                  {String(i + 1).padStart(2, "0")} · {pack.audience}
+                </p>
                 <p className="card-name mt-2">{pack.title}</p>
                 <p className="card-desc">{pack.summary}</p>
                 <div className="ticket">
@@ -172,15 +226,15 @@ export default function Home() {
           <p>Widths and heights on the product page. Price scales with area from the photographed base size.</p>
         </div>
         <div>
+          <strong>Light, then privacy</strong>
+          <p>Every listing names light control and privacy so the opening is specified before the cart.</p>
+        </div>
+        <div>
           <strong>Trade install</strong>
           <p>Partners quoted. Electrical for motors is a licensed trade you hire. No invented credentials.</p>
         </div>
         <div>
-          <strong>Financing</strong>
-          <p>Flexible payment options available. Rates belong to a future lender — not invented here.</p>
-        </div>
-        <div>
-          <strong>Honest photos</strong>
+          <strong>Honest plates</strong>
           <p>Each listing uses a high-resolution photo of that treatment or opening. No stretched thumbnails.</p>
         </div>
       </div>

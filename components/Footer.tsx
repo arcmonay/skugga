@@ -1,47 +1,43 @@
 import Link from "next/link";
 
-const rows: { label: string; links: { href: string; label: string }[] }[] = [
+const columns: { title: string; links: { href: string; label: string }[] }[] = [
   {
-    label: "Shop",
+    title: "Ljus",
     links: [
       { href: "/departments/blinds", label: "Blinds" },
       { href: "/departments/shades", label: "Shades" },
       { href: "/departments/drapery", label: "Drapery" },
       { href: "/departments/shutters", label: "Shutters" },
-      { href: "/departments/hardware", label: "Hardware" },
       { href: "/departments/film", label: "Window film" },
       { href: "/departments/exterior", label: "Exterior" },
-      { href: "/departments/screens", label: "Screens" },
-      { href: "/departments/motorization", label: "Motorization" },
-      { href: "/departments/installation", label: "Installation equipment" },
-      { href: "/departments/acoustic", label: "Acoustic" },
-      { href: "/packages", label: "Packages" },
+      { href: "/shop", label: "Full catalog" },
     ],
   },
   {
-    label: "Studio",
+    title: "Skugga",
     links: [
-      { href: "/measure", label: "Measure" },
-      { href: "/design", label: "Design your space" },
-      { href: "/motorize", label: "Motorize" },
+      { href: "/about", label: "About" },
       { href: "/projects", label: "Projects" },
+      { href: "/design", label: "Design your space" },
       { href: "/guides", label: "Guides" },
+      { href: "/measure", label: "Measure" },
       { href: "/compare", label: "Compare" },
     ],
   },
   {
-    label: "Trade",
+    title: "Rum",
     links: [
       { href: "/commercial", label: "Commercial" },
       { href: "/trade", label: "Trade program" },
+      { href: "/motorize", label: "Motorization" },
+      { href: "/packages", label: "Packages" },
+      { href: "/departments/installation", label: "Installation" },
       { href: "/quote", label: "Request a quote" },
-      { href: "/financing", label: "Payment options" },
     ],
   },
   {
-    label: "House",
+    title: "Desk",
     links: [
-      { href: "/about", label: "About" },
       { href: "/contact", label: "Contact" },
       { href: "/support", label: "Support" },
       { href: "/warranty", label: "Warranty" },
@@ -56,21 +52,28 @@ const rows: { label: string; links: { href: string; label: string }[] }[] = [
 
 export function Footer() {
   return (
-    <footer className="foot">
-      <div className="foot-mark">
-        <p className="foot-word">Skugga</p>
-        <p className="foot-dek">
-          Window coverings, shading, privacy, and control. A Nordic house for
-          homeowners, installers, designers, and commercial floors.
-          Direct-to-consumer and trade.
+    <footer className="colophon">
+      <div className="colo-head">
+        <div>
+          <p className="colo-word">Skugga</p>
+          <p className="colo-dek">
+            A Nordic light-study for architectural window coverings — blinds,
+            shades, drapery, film, exterior louvers, motorization, and commercial
+            runs. Specified for the opening, not styled as lifestyle collage.
+          </p>
+        </div>
+        <p className="colo-plate">
+          Plate folio
+          <br />
+          © 2025
         </p>
       </div>
-      <div className="foot-rows">
-        {rows.map((row) => (
-          <div key={row.label} className="foot-row">
-            <span>{row.label}</span>
-            <nav aria-label={row.label}>
-              {row.links.map((link) => (
+      <div className="colo-grid">
+        {columns.map((col) => (
+          <div key={col.title}>
+            <h3>{col.title}</h3>
+            <nav aria-label={col.title}>
+              {col.links.map((link) => (
                 <Link key={link.href + link.label} href={link.href}>
                   {link.label}
                 </Link>
@@ -79,9 +82,9 @@ export function Footer() {
           </div>
         ))}
       </div>
-      <p className="foot-legal">
-        © 2025 Skugga. All rights reserved. Listings use catalog photos of the
-        opening or the treatment shown. Reviews, certifications, installer
+      <p className="colo-legal">
+        © 2025 Skugga. All rights reserved. Catalog photographs show the treatment
+        or the opening it belongs to. Reviews, certifications, installer
         credentials, and financing partnerships are not invented on this site.
         Monthly figures are illustrations until a lender is connected.
       </p>
