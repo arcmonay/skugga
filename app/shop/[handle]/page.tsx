@@ -47,7 +47,6 @@ export default async function ProductPage({ params }: PageProps<"/shop/[handle]"
         </div>
         <div className="spec-rail">
           <p className="kicker">
-            Plate ·{" "}
             {collection ? (
               <Link href={`/departments/${collection.handle}`}>{collection.title}</Link>
             ) : (
@@ -122,7 +121,7 @@ export default async function ProductPage({ params }: PageProps<"/shop/[handle]"
       {related.length ? (
         <section className="section">
           <div className="section-head">
-            <h2 className="display text-3xl">Complementary plates</h2>
+            <h2 className="display text-2xl">You may also like</h2>
           </div>
           <ProductGrid products={related} />
         </section>

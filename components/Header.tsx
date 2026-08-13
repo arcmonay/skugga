@@ -4,79 +4,55 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useCart } from "@/lib/cart-context";
 
-const chapters = [
-  { href: "/#ljus", label: "Ljus", match: ["/", "/shop", "/departments", "/measure"] },
-  { href: "/#skugga", label: "Skugga", match: ["/about", "/projects", "/design", "/guides"] },
-  { href: "/#rum", label: "Rum", match: ["/commercial", "/trade", "/motorize", "/packages"] },
-];
-
-const track = [
-  { href: "/departments/blinds", label: "Blinds" },
+const primary = [
   { href: "/departments/shades", label: "Shades" },
+  { href: "/departments/blinds", label: "Blinds" },
   { href: "/departments/drapery", label: "Drapery" },
   { href: "/departments/shutters", label: "Shutters" },
+  { href: "/motorize", label: "Motorization" },
   { href: "/departments/film", label: "Film" },
   { href: "/departments/exterior", label: "Exterior" },
-  { href: "/departments/screens", label: "Screens" },
-  { href: "/departments/motorization", label: "Motorization" },
-  { href: "/departments/commercial", label: "Commercial" },
-  { href: "/departments/hardware", label: "Hardware" },
-  { href: "/departments/installation", label: "Installation" },
-  { href: "/departments/acoustic", label: "Acoustic" },
-  { href: "/trade", label: "Trade" },
+  { href: "/commercial", label: "Commercial" },
+  { href: "/shop", label: "Shop All" },
 ];
-
-function chapterActive(pathname: string, match: string[]) {
-  if (pathname === "/" && match.includes("/")) return true;
-  return match.some((m) => m !== "/" && pathname.startsWith(m));
-}
 
 export function Header() {
   const pathname = usePathname();
   const { count } = useCart();
-  const isHome = pathname === "/";
 
   return (
     <>
-      <aside className="chapter-spine" aria-label="Chapters">
-        <Link href="/" className="spine-mark" aria-label="Skugga home">
-          Skugga
-        </Link>
-        <nav className="spine-chapters" aria-label="Monograph chapters">
-          {chapters.map((c) => (
-            <Link
-              key={c.label}
-              href={c.href}
-              className={chapterActive(pathname, c.match) ? "is-active" : ""}
-            >
-              {c.label}
-            </Link>
-          ))}
-        </nav>
-        <span className="spine-folio">Vol. 01</span>
-      </aside>
-
-      <header className="track-header">
-        <div className="track-bar">
-          <Link href="/" className="sigil" aria-label="Skugga">
-            {!isHome ? <strong>Skugga</strong> : <strong aria-hidden="true">&nbsp;</strong>}
-            <em>Architectural shading</em>
+      <div className="promo-bar">
+        Free measure consult · Made-to-measure Nordic shading ·{" "}
+        <Link href="/measure">Book a measure</Link>
+      </div>
+      <header className="site-header">
+        <div className="header-top">
+          <nav className="header-util" aria-label="Help">
+            <Link href="/measure">Free Measure</Link>
+            <Link href="/design">Design Help</Link>
+            <Link href="/trade">Trade</Link>
+          </nav>
+          <Link href="/" className="logo">
+            Skugga
+            <span>Window Coverings</span>
           </Link>
-          <div />
-          <nav className="track-tools" aria-label="Studio tools">
-            <Link href="/measure">Measure</Link>
-            <Link href="/motorize">Motorize</Link>
-            <Link href="/quote">Quote</Link>
-            <Link href="/cart">Cart{count ? ` · ${count}` : ""}</Link>
+          <nav className="header-util right" aria-label="Account">
+            <Link href="/quote">Request a Quote</Link>
+            <Link href="/support">Support</Link>
+            <Link href="/cart">Cart{count ? ` (${count})` : ""}</Link>
           </nav>
         </div>
-        <nav className="curtain-track" aria-label="Treatments">
-          <span className="curtain-rail" aria-hidden="true" />
-          {track.map((item) => (
+        <nav className="primary-nav" aria-label="Products">
+          {primary.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className={pathname === item.href || pathname.startsWith(item.href + "/") ? "is-active" : ""}
+              className={
+                pathname === item.href || pathname.startsWith(item.href + "/")
+                  ? "is-active"
+                  : ""
+              }
             >
               {item.label}
             </Link>

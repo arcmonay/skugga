@@ -2,42 +2,45 @@ import Link from "next/link";
 
 const columns: { title: string; links: { href: string; label: string }[] }[] = [
   {
-    title: "Ljus",
+    title: "Shop",
     links: [
-      { href: "/departments/blinds", label: "Blinds" },
       { href: "/departments/shades", label: "Shades" },
+      { href: "/departments/blinds", label: "Blinds" },
       { href: "/departments/drapery", label: "Drapery" },
       { href: "/departments/shutters", label: "Shutters" },
       { href: "/departments/film", label: "Window film" },
       { href: "/departments/exterior", label: "Exterior" },
-      { href: "/shop", label: "Full catalog" },
+      { href: "/departments/motorization", label: "Motorization" },
+      { href: "/shop", label: "Shop all" },
     ],
   },
   {
-    title: "Skugga",
+    title: "Services",
     links: [
-      { href: "/about", label: "About" },
-      { href: "/projects", label: "Projects" },
+      { href: "/measure", label: "Free measure" },
       { href: "/design", label: "Design your space" },
-      { href: "/guides", label: "Guides" },
-      { href: "/measure", label: "Measure" },
+      { href: "/motorize", label: "Motorize" },
+      { href: "/quote", label: "Request a quote" },
+      { href: "/packages", label: "Packages" },
       { href: "/compare", label: "Compare" },
     ],
   },
   {
-    title: "Rum",
+    title: "Trade & commercial",
     links: [
       { href: "/commercial", label: "Commercial" },
       { href: "/trade", label: "Trade program" },
-      { href: "/motorize", label: "Motorization" },
-      { href: "/packages", label: "Packages" },
       { href: "/departments/installation", label: "Installation" },
-      { href: "/quote", label: "Request a quote" },
+      { href: "/departments/hardware", label: "Hardware" },
+      { href: "/financing", label: "Payment options" },
     ],
   },
   {
-    title: "Desk",
+    title: "Company",
     links: [
+      { href: "/about", label: "About" },
+      { href: "/projects", label: "Projects" },
+      { href: "/guides", label: "Guides" },
       { href: "/contact", label: "Contact" },
       { href: "/support", label: "Support" },
       { href: "/warranty", label: "Warranty" },
@@ -52,23 +55,19 @@ const columns: { title: string; links: { href: string; label: string }[] }[] = [
 
 export function Footer() {
   return (
-    <footer className="colophon">
-      <div className="colo-head">
-        <div>
-          <p className="colo-word">Skugga</p>
-          <p className="colo-dek">
-            A Nordic light-study for architectural window coverings — blinds,
-            shades, drapery, film, exterior louvers, motorization, and commercial
-            runs. Specified for the opening, not styled as lifestyle collage.
+    <footer className="site-footer">
+      <div className="footer-grid">
+        <div className="footer-brand">
+          <p className="logo">
+            Skugga
+            <span>Window Coverings</span>
+          </p>
+          <p>
+            Nordic architectural window coverings — shades, blinds, drapery,
+            film, exterior louvers, and motorization for home and commercial
+            openings.
           </p>
         </div>
-        <p className="colo-plate">
-          Plate folio
-          <br />
-          © 2025
-        </p>
-      </div>
-      <div className="colo-grid">
         {columns.map((col) => (
           <div key={col.title}>
             <h3>{col.title}</h3>
@@ -82,11 +81,11 @@ export function Footer() {
           </div>
         ))}
       </div>
-      <p className="colo-legal">
-        © 2025 Skugga. All rights reserved. Catalog photographs show the treatment
-        or the opening it belongs to. Reviews, certifications, installer
-        credentials, and financing partnerships are not invented on this site.
-        Monthly figures are illustrations until a lender is connected.
+      <p className="footer-legal">
+        © 2025 Skugga. All rights reserved. Catalog photographs show the
+        treatment or the opening it belongs to. Reviews, certifications,
+        installer credentials, and financing partnerships are not invented on
+        this site. Monthly figures are illustrations until a lender is connected.
       </p>
     </footer>
   );

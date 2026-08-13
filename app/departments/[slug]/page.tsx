@@ -24,8 +24,8 @@ export default async function DepartmentPage({
 
   return (
     <section className="section">
-      <p className="kicker">Plate · Collection {collection.bay}</p>
-      <h1 className="display text-4xl mt-2">{collection.title}</h1>
+      <p className="kicker">{collection.title}</p>
+      <h1 className="display text-3xl mt-2">{collection.title}</h1>
       <p className="lede mt-3 mb-10">{collection.description}</p>
       <ProductGrid products={products} />
     </section>

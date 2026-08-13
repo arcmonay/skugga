@@ -8,10 +8,10 @@ export const metadata = { title: "Measure your windows" };
 export default function MeasurePage() {
   return (
     <section className="section">
-      <p className="kicker">Studio · Measure</p>
-      <h1 className="display text-4xl mt-2">Measure the opening</h1>
+      <p className="kicker">Services</p>
+      <h1 className="display text-3xl mt-2">Measure your windows</h1>
       <p className="lede mt-3 mb-8">
-        Inside mount, outside mount, and what to write down before cloth is cut.
+        Inside mount, outside mount, and what to write down before a shade is cut.
         Glass walls and bays still need a trade measure.
       </p>
       <Image
