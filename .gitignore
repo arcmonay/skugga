@@ -30,10 +30,11 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-public/media/_raw/
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
 
-# unused photo scratch
-/public/media/_raw/
+public/media/_raw/
 
 # vercel
 .vercel
@@ -41,3 +42,5 @@ public/media/_raw/
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.vercel

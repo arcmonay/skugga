@@ -8,8 +8,6 @@
     "start": "next start",
     "lint": "eslint",
     "catalog": "node scripts/generate-catalog.mjs",
-    "catalog:csv": "node scripts/export-shopify-csv.mjs",
-    "catalog": "node scripts/generate-catalog.mjs",
     "catalog:csv": "node scripts/export-shopify-csv.mjs"
   },
   "dependencies": {

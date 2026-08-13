@@ -1,6 +1,6 @@
 {
   "brand": "Skugga",
-  "generatedAt": "2026-08-13T00:57:58.149Z",
+  "generatedAt": "2026-08-13T01:00:58.160Z",
   "collections": [
     {
       "handle": "blinds",
@@ -49,6 +49,30 @@
       "title": "Commercial",
       "bay": "08",
       "description": "Offices, hotels, and partition glass. Quoted as a floor, not a single SKU when the opening is large."
+    },
+    {
+      "handle": "shutters",
+      "title": "Shutters",
+      "bay": "09",
+      "description": "Exterior louvers and wood shutters photographed on the elevation — not interior plantation stock art."
+    },
+    {
+      "handle": "hardware",
+      "title": "Curtain Hardware",
+      "bay": "10",
+      "description": "Rods, recessed tracks, and ceiling systems shown with the drapery they carry."
+    },
+    {
+      "handle": "trade",
+      "title": "Trade Supplies",
+      "bay": "11",
+      "description": "Field tools, brackets, and consumables for installers who reorder."
+    },
+    {
+      "handle": "acoustic",
+      "title": "Acoustic & Space",
+      "bay": "12",
+      "description": "Room dividers and privacy curtains for dining rooms, clinics, and offices."
     }
   ],
   "products": [
@@ -1916,6 +1940,608 @@
         "film"
       ],
       "image": "/media/catalog/awning.jpg"
+    },
+    {
+      "id": "sk-019",
+      "handle": "skugga-wood-exterior-shutter-19",
+      "currency": "USD",
+      "sku": "SK-0019",
+      "brand": "Skugga",
+      "financing": false,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": false,
+      "monthly": 12,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 421,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "This listing is manual. See Motorization for glass-wall and roller systems that photograph with motors in mind."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Wood Exterior Shutter",
+      "description": "Arched, closed wood shutters in a stone surround. The listing photo is this weathered wood pair — a traditional exterior shutter, not an interior plantation panel.",
+      "collection": "shutters",
+      "price": 390,
+      "productType": "Wood exterior shutter",
+      "material": "Wood",
+      "color": "Dark oak",
+      "lightControl": "blackout",
+      "privacy": "high",
+      "insulation": true,
+      "blackout": true,
+      "motorized": false,
+      "motorizationAvailable": false,
+      "indoorOutdoor": "outdoor",
+      "useCase": "home",
+      "mountType": "Exterior hinge",
+      "madeToMeasure": true,
+      "audiences": [
+        "Architects",
+        "Homeowners"
+      ],
+      "applications": [
+        "Exterior elevations",
+        "Courtyards"
+      ],
+      "intendedUsers": [
+        "Architects",
+        "Builders"
+      ],
+      "benefits": [
+        "Made to the arch from shop drawings",
+        "Finish samples on request",
+        "Not an interior plantation shutter"
+      ],
+      "included": [
+        "Pair of shutters",
+        "Hinges",
+        "Latches"
+      ],
+      "highlight": "Solid wood exterior shutters, arched to the opening",
+      "dimensions": "Priced per pair at 36 × 48 in",
+      "baseWidth": 36,
+      "baseHeight": 48,
+      "pricePerSqFt": 28,
+      "fabrics": [
+        "Dark oak"
+      ],
+      "opennessOptions": [
+        "Closed",
+        "Open"
+      ],
+      "controlMethods": [
+        "Manual"
+      ],
+      "tags": [
+        "shutters",
+        "wood",
+        "exterior",
+        "custom"
+      ],
+      "complementaryTags": [
+        "exterior",
+        "hardware"
+      ],
+      "image": "/media/catalog/wood-shutters.jpg"
+    },
+    {
+      "id": "sk-020",
+      "handle": "skugga-exterior-louvered-shutter-20",
+      "currency": "USD",
+      "sku": "SK-0020",
+      "brand": "Skugga",
+      "financing": true,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": false,
+      "trending": false,
+      "monthly": 13,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 518,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "This listing is manual. See Motorization for glass-wall and roller systems that photograph with motors in mind."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Exterior Louvered Shutter",
+      "description": "A forest-green exterior louvered shutter beside a white grid window with dark interior blinds. The listing photo is this traditional elevation.",
+      "collection": "shutters",
+      "price": 480,
+      "productType": "Exterior shutter",
+      "material": "Composite",
+      "color": "Forest green",
+      "lightControl": "adjustable",
+      "privacy": "high",
+      "insulation": true,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": false,
+      "indoorOutdoor": "outdoor",
+      "useCase": "home",
+      "mountType": "Exterior hinge",
+      "madeToMeasure": true,
+      "audiences": [
+        "Homeowners",
+        "Builders"
+      ],
+      "applications": [
+        "Street elevations",
+        "Renovations"
+      ],
+      "intendedUsers": [
+        "Builders",
+        "Homeowners"
+      ],
+      "benefits": [
+        "Painted composite for exterior duty",
+        "Interior blinds in the photo are a separate SKU",
+        "Hardware included"
+      ],
+      "included": [
+        "One shutter panel",
+        "Hinges",
+        "Shutter dog"
+      ],
+      "highlight": "Operable exterior louvers for classic elevations",
+      "dimensions": "Priced per panel at 18 × 60 in",
+      "baseWidth": 18,
+      "baseHeight": 60,
+      "pricePerSqFt": 42,
+      "fabrics": [
+        "Forest green"
+      ],
+      "opennessOptions": [
+        "Louvered"
+      ],
+      "controlMethods": [
+        "Manual"
+      ],
+      "tags": [
+        "shutters",
+        "exterior",
+        "composite",
+        "louvered"
+      ],
+      "complementaryTags": [
+        "blinds",
+        "exterior"
+      ],
+      "image": "/media/catalog/shutters.jpg"
+    },
+    {
+      "id": "sk-021",
+      "handle": "skugga-recessed-ceiling-track-21",
+      "currency": "USD",
+      "sku": "SK-0021",
+      "brand": "Skugga",
+      "financing": false,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": false,
+      "monthly": 12,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 367,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "A motor add-on is available on this page. It is not included unless you select it."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Recessed Ceiling Track",
+      "description": "A recessed drapery track carrying full-height cloth in a luxury bedroom. This SKU is the track — the photo shows the finished install.",
+      "collection": "hardware",
+      "price": 340,
+      "productType": "Ceiling curtain track",
+      "material": "Aluminum",
+      "color": "White",
+      "lightControl": "sheer",
+      "privacy": "low",
+      "insulation": false,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": true,
+      "indoorOutdoor": "indoor",
+      "useCase": "both",
+      "mountType": "Ceiling mount",
+      "madeToMeasure": true,
+      "audiences": [
+        "Hotels",
+        "Designers",
+        "Installers"
+      ],
+      "applications": [
+        "Bedrooms",
+        "Hotels",
+        "Clinics"
+      ],
+      "intendedUsers": [
+        "Installers",
+        "Designers"
+      ],
+      "benefits": [
+        "Shown with the luxury drape listing",
+        "Motorized traverse available",
+        "Carriers included"
+      ],
+      "included": [
+        "Track",
+        "Carriers",
+        "End stops",
+        "Ceiling clips"
+      ],
+      "highlight": "Recessed track for hospitality and residential drapery",
+      "dimensions": "Priced per 8 ft run",
+      "baseWidth": 96,
+      "baseHeight": 1,
+      "pricePerSqFt": 4,
+      "fabrics": [
+        "White aluminum"
+      ],
+      "opennessOptions": [
+        "Traverse"
+      ],
+      "controlMethods": [
+        "Hand",
+        "Motor"
+      ],
+      "tags": [
+        "hardware",
+        "tracks",
+        "ceiling",
+        "commercial"
+      ],
+      "complementaryTags": [
+        "drapery",
+        "motorization",
+        "acoustic"
+      ],
+      "image": "/media/catalog/luxury-track.jpg"
+    },
+    {
+      "id": "sk-022",
+      "handle": "skugga-installer-tool-kit-22",
+      "currency": "USD",
+      "sku": "SK-0022",
+      "brand": "Skugga",
+      "financing": false,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": false,
+      "monthly": 12,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 84,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Standard sizes ship as listed. Custom widths can be quoted."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "This listing is manual. See Motorization for glass-wall and roller systems that photograph with motors in mind."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Installer Tool Kit",
+      "description": "A job-site still of a technician at metal assembly. This SKU is the field pouch — tape, level, bits — not a finished window covering.",
+      "collection": "trade",
+      "price": 78,
+      "productType": "Installation tools",
+      "material": "Steel / wood",
+      "color": "Natural",
+      "lightControl": "adjustable",
+      "privacy": "low",
+      "insulation": false,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": false,
+      "indoorOutdoor": "both",
+      "useCase": "professional",
+      "mountType": "N/A",
+      "madeToMeasure": false,
+      "audiences": [
+        "Installers",
+        "Window companies"
+      ],
+      "applications": [
+        "Field install",
+        "Service calls"
+      ],
+      "intendedUsers": [
+        "Installers"
+      ],
+      "benefits": [
+        "Built for reorder",
+        "Replacement bits stocked",
+        "The drill in related photos is not this SKU"
+      ],
+      "included": [
+        "Pouch",
+        "Tape",
+        "Level",
+        "Driver bits"
+      ],
+      "highlight": "Measuring and install tools for repeat trade orders",
+      "dimensions": "Pouch 14 × 9 in",
+      "baseWidth": 14,
+      "baseHeight": 9,
+      "pricePerSqFt": 78,
+      "fabrics": [
+        "Canvas"
+      ],
+      "opennessOptions": [
+        "N/A"
+      ],
+      "controlMethods": [
+        "N/A"
+      ],
+      "tags": [
+        "trade",
+        "tools",
+        "measuring",
+        "installers",
+        "parts"
+      ],
+      "complementaryTags": [
+        "hardware",
+        "blinds",
+        "shades"
+      ],
+      "image": "/media/trade.jpg"
+    },
+    {
+      "id": "sk-023",
+      "handle": "skugga-acoustic-partition-screen-23",
+      "currency": "USD",
+      "sku": "SK-0023",
+      "brand": "Skugga",
+      "financing": true,
+      "quoteOnly": true,
+      "inStock": true,
+      "featured": false,
+      "trending": false,
+      "monthly": 89,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "3–8 weeks, measured and quoted",
+      "installation": "Trade install quoted. Licensed electrical for motors is the buyer’s contractor.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 3456,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "This listing is manual. See Motorization for glass-wall and roller systems that photograph with motors in mind."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Acoustic Partition Screen",
+      "description": "Vertical slatted screens dividing a charcoal-and-oak restaurant. The listing photo is this dining room — architectural partitions, not a residential roller.",
+      "collection": "acoustic",
+      "price": 3200,
+      "productType": "Room divider",
+      "material": "Wood / metal",
+      "color": "Oak and black",
+      "lightControl": "light-filtering",
+      "privacy": "medium",
+      "insulation": false,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": false,
+      "indoorOutdoor": "indoor",
+      "useCase": "professional",
+      "mountType": "Floor / ceiling",
+      "madeToMeasure": true,
+      "audiences": [
+        "Restaurants",
+        "Hotels",
+        "Offices"
+      ],
+      "applications": [
+        "Dining rooms",
+        "Lobbies",
+        "Studios"
+      ],
+      "intendedUsers": [
+        "Architects",
+        "Contractors"
+      ],
+      "benefits": [
+        "Quoted per bay",
+        "Acoustic curtain option on the same quote",
+        "Shop drawings required"
+      ],
+      "included": [
+        "Quoted partition"
+      ],
+      "highlight": "Quoted partitions for restaurants, offices, and hotels",
+      "dimensions": "Quoted per bay",
+      "baseWidth": 48,
+      "baseHeight": 96,
+      "pricePerSqFt": 28,
+      "fabrics": [
+        "Oak"
+      ],
+      "opennessOptions": [
+        "Open slat"
+      ],
+      "controlMethods": [
+        "Fixed"
+      ],
+      "tags": [
+        "acoustic",
+        "room divider",
+        "commercial",
+        "privacy",
+        "restaurant"
+      ],
+      "complementaryTags": [
+        "drapery",
+        "hardware",
+        "commercial"
+      ],
+      "image": "/media/catalog/restaurant.jpg"
+    },
+    {
+      "id": "sk-024",
+      "handle": "skugga-clinic-privacy-film-24",
+      "currency": "USD",
+      "sku": "SK-0024",
+      "brand": "Skugga",
+      "financing": false,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": false,
+      "trending": false,
+      "monthly": 12,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 96,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Standard sizes ship as listed. Custom widths can be quoted."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "This listing is manual. See Motorization for glass-wall and roller systems that photograph with motors in mind."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Clinic Privacy Film",
+      "description": "Frosted horizontal bands on a clinic reception glass partition. The listing photo is this healthcare desk — film as privacy, not a residential roller.",
+      "collection": "film",
+      "price": 89,
+      "productType": "Privacy window film",
+      "material": "Polyester film",
+      "color": "Frosted",
+      "lightControl": "light-filtering",
+      "privacy": "high",
+      "insulation": false,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": false,
+      "indoorOutdoor": "indoor",
+      "useCase": "both",
+      "mountType": "Surface applied",
+      "madeToMeasure": false,
+      "audiences": [
+        "Clinics",
+        "Offices",
+        "Homeowners"
+      ],
+      "applications": [
+        "Clinics",
+        "Offices",
+        "Bathrooms"
+      ],
+      "intendedUsers": [
+        "Facility managers",
+        "Installers"
+      ],
+      "benefits": [
+        "Cut on site",
+        "Commercial patterns quoted",
+        "Does not replace shades for heat"
+      ],
+      "included": [
+        "Film roll",
+        "Squeegee",
+        "Application guide"
+      ],
+      "highlight": "Frosted privacy film for glass partitions and sidelights",
+      "dimensions": "Roll 24 in × 15 ft",
+      "baseWidth": 24,
+      "baseHeight": 180,
+      "pricePerSqFt": 4,
+      "fabrics": [
+        "Frosted"
+      ],
+      "opennessOptions": [
+        "Frost"
+      ],
+      "controlMethods": [
+        "Applied"
+      ],
+      "tags": [
+        "film",
+        "privacy",
+        "frosted",
+        "commercial",
+        "healthcare"
+      ],
+      "complementaryTags": [
+        "shades",
+        "acoustic",
+        "commercial"
+      ],
+      "image": "/media/catalog/clinic.jpg"
     }
   ]
 }
