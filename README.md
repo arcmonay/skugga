@@ -1,36 +1,23 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Skugga
 
-## Getting Started
+Nordic architectural shading house. Window coverings, privacy, light control, and commercial treatments.
 
-First, run the development server:
+Live catalog runs on `data/catalog.json` and a browser cart until Shopify credentials are set.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Shopify
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+1. Copy `.env.example` to `.env.local` and set `SHOPIFY_STORE_DOMAIN` and `SHOPIFY_STOREFRONT_TOKEN`.
+2. `npm run catalog` regenerates the JSON catalog.
+3. `npm run catalog:csv` writes `data/shopify-products.csv` for Shopify Admin → Products → Import.
+4. Image Src in the CSV points at `https://raw.githubusercontent.com/arcmonay/skugga/main/public` plus each product image path.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Until those env vars exist, the site does not call the Storefront API.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Scripts
 
-## Learn More
+- `npm run dev` — local App Router
+- `npm run build` — production build
+- `npm run catalog`
+- `npm run catalog:csv`
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+© 2025 Skugga.

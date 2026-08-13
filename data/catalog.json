@@ -1,0 +1,1921 @@
+{
+  "brand": "Skugga",
+  "generatedAt": "2026-08-13T00:57:58.149Z",
+  "collections": [
+    {
+      "handle": "blinds",
+      "title": "Blinds",
+      "bay": "01",
+      "description": "Wood-look, aluminum, and office venetians for light, privacy, and a clean Nordic line."
+    },
+    {
+      "handle": "shades",
+      "title": "Shades",
+      "bay": "02",
+      "description": "Roller and mixed bay treatments — light-filtering fabrics photographed in real rooms."
+    },
+    {
+      "handle": "drapery",
+      "title": "Drapery",
+      "bay": "03",
+      "description": "Linen, sheers, and recessed-track layers for privacy without a heavy hotel look."
+    },
+    {
+      "handle": "film",
+      "title": "Window Film",
+      "bay": "04",
+      "description": "Frost and privacy film for baths and sidelights where fabric does not belong."
+    },
+    {
+      "handle": "exterior",
+      "title": "Exterior Shading",
+      "bay": "05",
+      "description": "Louvers, screens, and architectural canopies specified for the facade — not patio furniture."
+    },
+    {
+      "handle": "screens",
+      "title": "Screens",
+      "bay": "06",
+      "description": "Perforated metal privacy screens for upper-story windows and street-facing glass."
+    },
+    {
+      "handle": "motorization",
+      "title": "Motorization",
+      "bay": "07",
+      "description": "Motors, controls, and glass-wall systems. Listed only where the photo shows the opening."
+    },
+    {
+      "handle": "commercial",
+      "title": "Commercial",
+      "bay": "08",
+      "description": "Offices, hotels, and partition glass. Quoted as a floor, not a single SKU when the opening is large."
+    }
+  ],
+  "products": [
+    {
+      "id": "sk-001",
+      "handle": "skugga-fjord-white-wood-look-venetian-1",
+      "currency": "USD",
+      "sku": "SK-0001",
+      "brand": "Skugga",
+      "financing": false,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": true,
+      "monthly": 12,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 237,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "This listing is manual. See Motorization for glass-wall and roller systems that photograph with motors in mind."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Fjord White Wood-Look Venetian",
+      "description": "Wide white slats on a multi-pane window with a pitcher on the sill. The listing photo is this venetian — wood-look texture, white ladder cords, slats tilted to throw light across the frame.",
+      "collection": "blinds",
+      "price": 219,
+      "productType": "Wood-look venetian blind",
+      "material": "Faux-wood composite slats",
+      "color": "White",
+      "lightControl": "adjustable",
+      "privacy": "high",
+      "insulation": true,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": false,
+      "indoorOutdoor": "indoor",
+      "useCase": "home",
+      "mountType": "Inside mount",
+      "madeToMeasure": true,
+      "audiences": [
+        "Home",
+        "Kitchen",
+        "Bedroom"
+      ],
+      "applications": [
+        "Kitchens",
+        "Bath-adjacent windows",
+        "Street-facing rooms"
+      ],
+      "intendedUsers": [
+        "Homeowners",
+        "Interior designers"
+      ],
+      "benefits": [
+        "Photo matches this slat and sill",
+        "Tilts for privacy without a full drop",
+        "Wipe-clean slats"
+      ],
+      "included": [
+        "Blind",
+        "Valance",
+        "Mounting brackets",
+        "Tilt wand"
+      ],
+      "highlight": "White wood-look slats photographed on a garden window",
+      "dimensions": "Base 36 × 48 in, made to measure",
+      "baseWidth": 36,
+      "baseHeight": 48,
+      "pricePerSqFt": 18,
+      "fabrics": [
+        "White faux-wood"
+      ],
+      "opennessOptions": [
+        "Tilt open",
+        "Tilt closed"
+      ],
+      "controlMethods": [
+        "Wand"
+      ],
+      "tags": [
+        "blinds",
+        "venetian",
+        "white",
+        "wood-look",
+        "cordless-look"
+      ],
+      "complementaryTags": [
+        "shades",
+        "drapery",
+        "film"
+      ],
+      "image": "/media/catalog/fjord-venetian.jpg"
+    },
+    {
+      "id": "sk-002",
+      "handle": "skugga-lite-aluminum-mini-blind-2",
+      "currency": "USD",
+      "sku": "SK-0002",
+      "brand": "Skugga",
+      "financing": false,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": false,
+      "monthly": 12,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 96,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "This listing is manual. See Motorization for glass-wall and roller systems that photograph with motors in mind."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Lite Aluminum Mini Blind",
+      "description": "A close crop of thin aluminum slats with white ladder cords and a garden bokeh beyond the glass. This is a mini venetian, not a wood blind.",
+      "collection": "blinds",
+      "price": 89,
+      "productType": "Aluminum mini blind",
+      "material": "Painted aluminum",
+      "color": "White",
+      "lightControl": "adjustable",
+      "privacy": "medium",
+      "insulation": false,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": false,
+      "indoorOutdoor": "indoor",
+      "useCase": "both",
+      "mountType": "Inside mount",
+      "madeToMeasure": true,
+      "audiences": [
+        "Home",
+        "Rental",
+        "Office"
+      ],
+      "applications": [
+        "Utility rooms",
+        "Secondary bedrooms",
+        "Small offices"
+      ],
+      "intendedUsers": [
+        "Homeowners",
+        "Property managers"
+      ],
+      "benefits": [
+        "Lightweight headrail",
+        "Catalog photo is this slat profile",
+        "Priced as a standard window"
+      ],
+      "included": [
+        "Blind",
+        "Brackets",
+        "Tilt wand"
+      ],
+      "highlight": "Thin white aluminum slats, photographed at the glass",
+      "dimensions": "Base 30 × 42 in, made to measure",
+      "baseWidth": 30,
+      "baseHeight": 42,
+      "pricePerSqFt": 10,
+      "fabrics": [
+        "White aluminum"
+      ],
+      "opennessOptions": [
+        "Tilt open",
+        "Tilt closed"
+      ],
+      "controlMethods": [
+        "Wand"
+      ],
+      "tags": [
+        "blinds",
+        "aluminum",
+        "mini",
+        "venetian"
+      ],
+      "complementaryTags": [
+        "film",
+        "shades"
+      ],
+      "image": "/media/catalog/lite-mini.jpg"
+    },
+    {
+      "id": "sk-003",
+      "handle": "skugga-studio-office-venetian-3",
+      "currency": "USD",
+      "sku": "SK-0003",
+      "brand": "Skugga",
+      "financing": false,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": true,
+      "monthly": 12,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 280,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "A motor add-on is available on this page. It is not included unless you select it."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Studio Office Venetian",
+      "description": "White horizontal blinds throwing hard stripes of sun across a white desk, wicker chair, and two floral prints. The photo is a home office — not a factory thumbnail.",
+      "collection": "blinds",
+      "price": 259,
+      "productType": "Office venetian blind",
+      "material": "Painted aluminum",
+      "color": "White",
+      "lightControl": "adjustable",
+      "privacy": "high",
+      "insulation": false,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": true,
+      "indoorOutdoor": "indoor",
+      "useCase": "both",
+      "mountType": "Inside mount",
+      "madeToMeasure": true,
+      "audiences": [
+        "Home office",
+        "Studio",
+        "Commercial desk"
+      ],
+      "applications": [
+        "Desks at the window",
+        "Glare control",
+        "Daytime privacy"
+      ],
+      "intendedUsers": [
+        "Home offices",
+        "Small studios"
+      ],
+      "benefits": [
+        "Shows the shadow pattern this slat actually throws",
+        "Optional motor add-on",
+        "Pairs with a roller on adjacent glass"
+      ],
+      "included": [
+        "Blind",
+        "Brackets",
+        "Tilt control"
+      ],
+      "highlight": "White slats, desk-side glare control",
+      "dimensions": "Base 48 × 60 in, made to measure",
+      "baseWidth": 48,
+      "baseHeight": 60,
+      "pricePerSqFt": 14,
+      "fabrics": [
+        "White aluminum"
+      ],
+      "opennessOptions": [
+        "Tilt open",
+        "Tilt closed"
+      ],
+      "controlMethods": [
+        "Wand",
+        "Optional motor"
+      ],
+      "tags": [
+        "blinds",
+        "office",
+        "venetian",
+        "motorize"
+      ],
+      "complementaryTags": [
+        "shades",
+        "motorization",
+        "commercial"
+      ],
+      "image": "/media/catalog/studio-venetian.jpg"
+    },
+    {
+      "id": "sk-004",
+      "handle": "skugga-linea-light-filtering-roller-4",
+      "currency": "USD",
+      "sku": "SK-0004",
+      "brand": "Skugga",
+      "financing": true,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": true,
+      "monthly": 12,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 485,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "A motor add-on is available on this page. It is not included unless you select it."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Linea Light-Filtering Roller",
+      "description": "Floor-to-ceiling black-framed glass with light-gray rollers partly raised in a Nordic living room — sofa, stair, and a dog on the rug. The listing photo is this shade on this wall of glass.",
+      "collection": "shades",
+      "price": 449,
+      "productType": "Light-filtering roller shade",
+      "material": "Woven polyester",
+      "color": "Light gray",
+      "lightControl": "light-filtering",
+      "privacy": "medium",
+      "insulation": true,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": true,
+      "indoorOutdoor": "indoor",
+      "useCase": "home",
+      "mountType": "Ceiling or frame",
+      "madeToMeasure": true,
+      "audiences": [
+        "Home",
+        "Open plan"
+      ],
+      "applications": [
+        "Living rooms",
+        "Stair halls",
+        "Large sliding glass"
+      ],
+      "intendedUsers": [
+        "Homeowners",
+        "Builders"
+      ],
+      "benefits": [
+        "Photo is this roller on this glass wall",
+        "Motor add-on available",
+        "Same fabric family as the commercial roller"
+      ],
+      "included": [
+        "Shade",
+        "Tube",
+        "Brackets",
+        "Chain or motor kit if selected"
+      ],
+      "highlight": "Gray rollers on black-framed architectural glass",
+      "dimensions": "Base 72 × 96 in, made to measure",
+      "baseWidth": 72,
+      "baseHeight": 96,
+      "pricePerSqFt": 9,
+      "fabrics": [
+        "Light gray filter",
+        "Oat filter",
+        "Charcoal solar"
+      ],
+      "opennessOptions": [
+        "3%",
+        "5%",
+        "10%"
+      ],
+      "controlMethods": [
+        "Chain",
+        "Motor + remote"
+      ],
+      "tags": [
+        "shades",
+        "roller",
+        "motorize",
+        "living"
+      ],
+      "complementaryTags": [
+        "drapery",
+        "motorization",
+        "blinds"
+      ],
+      "image": "/media/catalog/linea-roller.jpg"
+    },
+    {
+      "id": "sk-005",
+      "handle": "skugga-frame-roller-shade-5",
+      "currency": "USD",
+      "sku": "SK-0005",
+      "brand": "Skugga",
+      "financing": false,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": false,
+      "monthly": 12,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 355,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "A motor add-on is available on this page. It is not included unless you select it."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Frame Roller Shade",
+      "description": "A close view of a sage-gray roller stopped halfway in a black architectural frame, white hem bar and beaded chain visible. This is the shade itself — not a room collage.",
+      "collection": "shades",
+      "price": 329,
+      "productType": "Roller shade",
+      "material": "Woven solar/filter fabric",
+      "color": "Sage gray",
+      "lightControl": "solar",
+      "privacy": "medium",
+      "insulation": true,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": true,
+      "indoorOutdoor": "indoor",
+      "useCase": "both",
+      "mountType": "Inside mount",
+      "madeToMeasure": true,
+      "audiences": [
+        "Home",
+        "Office"
+      ],
+      "applications": [
+        "Black-framed windows",
+        "Solar control",
+        "Minimal interiors"
+      ],
+      "intendedUsers": [
+        "Homeowners",
+        "Architects"
+      ],
+      "benefits": [
+        "Hem bar and chain match the photo",
+        "Optional motor",
+        "Pairs with drapery on the same opening"
+      ],
+      "included": [
+        "Shade",
+        "Tube",
+        "Chain",
+        "Brackets"
+      ],
+      "highlight": "Sage-gray fabric in a black frame, chain at the jamb",
+      "dimensions": "Base 36 × 64 in, made to measure",
+      "baseWidth": 36,
+      "baseHeight": 64,
+      "pricePerSqFt": 12,
+      "fabrics": [
+        "Sage gray",
+        "White",
+        "Charcoal"
+      ],
+      "opennessOptions": [
+        "3%",
+        "5%"
+      ],
+      "controlMethods": [
+        "Chain",
+        "Motor + remote"
+      ],
+      "tags": [
+        "shades",
+        "roller",
+        "solar",
+        "motorize"
+      ],
+      "complementaryTags": [
+        "drapery",
+        "motorization"
+      ],
+      "image": "/media/catalog/roller.jpg"
+    },
+    {
+      "id": "sk-006",
+      "handle": "skugga-commercial-desk-roller-6",
+      "currency": "USD",
+      "sku": "SK-0006",
+      "brand": "Skugga",
+      "financing": true,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": true,
+      "monthly": 20,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 778,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "A motor add-on is available on this page. It is not included unless you select it."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Commercial Desk Roller",
+      "description": "A long wood counter against a city window wall, white chairs, a laptop, and beaded shade chains hanging at the mullions. Specified for offices that need a quiet drop, not a residential valance.",
+      "collection": "shades",
+      "price": 720,
+      "productType": "Commercial roller shade",
+      "material": "Contract filter fabric",
+      "color": "Light gray",
+      "lightControl": "light-filtering",
+      "privacy": "medium",
+      "insulation": true,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": true,
+      "indoorOutdoor": "indoor",
+      "useCase": "professional",
+      "mountType": "Mullion or ceiling",
+      "madeToMeasure": true,
+      "audiences": [
+        "Office",
+        "Coworking",
+        "Trade"
+      ],
+      "applications": [
+        "Window walls",
+        "Hot-desk counters",
+        "Glare on screens"
+      ],
+      "intendedUsers": [
+        "Facility managers",
+        "Architects"
+      ],
+      "benefits": [
+        "Photo is this counter and these chains",
+        "Contract fabric",
+        "Motor available for long runs"
+      ],
+      "included": [
+        "Shade",
+        "Tube",
+        "Chain",
+        "Commercial brackets"
+      ],
+      "highlight": "Office window-wall roller with visible control chains",
+      "dimensions": "Base 60 × 96 in, made to measure",
+      "baseWidth": 60,
+      "baseHeight": 96,
+      "pricePerSqFt": 11,
+      "fabrics": [
+        "Light gray filter",
+        "Charcoal solar"
+      ],
+      "opennessOptions": [
+        "3%",
+        "5%",
+        "10%"
+      ],
+      "controlMethods": [
+        "Chain",
+        "Motor + switch"
+      ],
+      "tags": [
+        "shades",
+        "commercial",
+        "office",
+        "roller"
+      ],
+      "complementaryTags": [
+        "commercial",
+        "motorization",
+        "film"
+      ],
+      "image": "/media/catalog/commercial-roller.jpg"
+    },
+    {
+      "id": "sk-007",
+      "handle": "skugga-bay-mixed-treatment-7",
+      "currency": "USD",
+      "sku": "SK-0007",
+      "brand": "Skugga",
+      "financing": true,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": false,
+      "monthly": 41,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 1598,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "A motor add-on is available on this page. It is not included unless you select it."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Bay Mixed Treatment",
+      "description": "A dining bay with white venetians on the side lights and a light-gray shade on the center pane, living room windows repeating the same pair. One opening, two products, photographed together.",
+      "collection": "shades",
+      "price": 1480,
+      "productType": "Bay window shade and blind set",
+      "material": "Aluminum slats and filter fabric",
+      "color": "White and light gray",
+      "lightControl": "light-filtering",
+      "privacy": "high",
+      "insulation": true,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": true,
+      "indoorOutdoor": "indoor",
+      "useCase": "home",
+      "mountType": "Inside each pane",
+      "madeToMeasure": true,
+      "audiences": [
+        "Home",
+        "Dining"
+      ],
+      "applications": [
+        "Bay windows",
+        "Open living-dining",
+        "Street facades"
+      ],
+      "intendedUsers": [
+        "Homeowners",
+        "Designers"
+      ],
+      "benefits": [
+        "Photo shows blinds and shade on the same bay",
+        "Sold as a set",
+        "Motor optional on the center shade"
+      ],
+      "included": [
+        "Side blinds",
+        "Center shade",
+        "Brackets",
+        "Controls"
+      ],
+      "highlight": "Venetians on the sides, roller on the center pane",
+      "dimensions": "Quoted per bay; base 96 × 72 in",
+      "baseWidth": 96,
+      "baseHeight": 72,
+      "pricePerSqFt": 16,
+      "fabrics": [
+        "White slat",
+        "Gray filter"
+      ],
+      "opennessOptions": [
+        "Tilt",
+        "5% shade"
+      ],
+      "controlMethods": [
+        "Wand",
+        "Chain",
+        "Optional motor"
+      ],
+      "tags": [
+        "shades",
+        "blinds",
+        "bay",
+        "mixed"
+      ],
+      "complementaryTags": [
+        "drapery",
+        "blinds"
+      ],
+      "image": "/media/catalog/bay-mixed.jpg"
+    },
+    {
+      "id": "sk-008",
+      "handle": "skugga-ceiling-mount-linen-drape-8",
+      "currency": "USD",
+      "sku": "SK-0008",
+      "brand": "Skugga",
+      "financing": true,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": true,
+      "monthly": 25,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 961,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "A motor add-on is available on this page. It is not included unless you select it."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Ceiling-Mount Linen Drape",
+      "description": "Floor-to-ceiling off-white linen at a living-room window, cognac sofa, sage wall, and a kitchen beyond. The photo is this drape stacked at the glass — not a stock rod on a white background.",
+      "collection": "drapery",
+      "price": 890,
+      "productType": "Linen drapery panel set",
+      "material": "Linen-look polyester",
+      "color": "Off-white",
+      "lightControl": "light-filtering",
+      "privacy": "medium",
+      "insulation": true,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": true,
+      "indoorOutdoor": "indoor",
+      "useCase": "home",
+      "mountType": "Ceiling track or rod",
+      "madeToMeasure": true,
+      "audiences": [
+        "Home",
+        "Living"
+      ],
+      "applications": [
+        "Living rooms",
+        "Open plans",
+        "Layer over shades"
+      ],
+      "intendedUsers": [
+        "Homeowners",
+        "Designers"
+      ],
+      "benefits": [
+        "Photo is this stack at this window",
+        "Track or rod",
+        "Motorized track optional"
+      ],
+      "included": [
+        "Pair of panels",
+        "Hooks",
+        "Pin-on tape"
+      ],
+      "highlight": "Off-white linen, ceiling to floor, living room glass",
+      "dimensions": "Base pair 100 × 108 in",
+      "baseWidth": 100,
+      "baseHeight": 108,
+      "pricePerSqFt": 8,
+      "fabrics": [
+        "Off-white linen-look",
+        "Oat",
+        "Charcoal"
+      ],
+      "opennessOptions": [
+        "Filter",
+        "Unlined"
+      ],
+      "controlMethods": [
+        "Hand draw",
+        "Optional motor track"
+      ],
+      "tags": [
+        "drapery",
+        "linen",
+        "living",
+        "track"
+      ],
+      "complementaryTags": [
+        "shades",
+        "hardware",
+        "motorization"
+      ],
+      "image": "/media/catalog/linen-drape.jpg"
+    },
+    {
+      "id": "sk-009",
+      "handle": "skugga-layered-sheer-and-drape-9",
+      "currency": "USD",
+      "sku": "SK-0009",
+      "brand": "Skugga",
+      "financing": true,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": false,
+      "monthly": 37,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 1447,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "A motor add-on is available on this page. It is not included unless you select it."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Layered Sheer and Drape",
+      "description": "A bedroom with an inner white sheer and an outer taupe panel pulled aside, recessed at the ceiling. Daytime privacy from the sheer; the heavier cloth is for night.",
+      "collection": "drapery",
+      "price": 1340,
+      "productType": "Layered drapery",
+      "material": "Sheer voile and taupe cloth",
+      "color": "White and taupe",
+      "lightControl": "sheer",
+      "privacy": "high",
+      "insulation": true,
+      "blackout": true,
+      "motorized": false,
+      "motorizationAvailable": true,
+      "indoorOutdoor": "indoor",
+      "useCase": "home",
+      "mountType": "Recessed ceiling track",
+      "madeToMeasure": true,
+      "audiences": [
+        "Home",
+        "Bedroom",
+        "Hotel-style"
+      ],
+      "applications": [
+        "Bedrooms",
+        "Guest rooms",
+        "Night blackout with day sheer"
+      ],
+      "intendedUsers": [
+        "Homeowners",
+        "Hospitality specifiers"
+      ],
+      "benefits": [
+        "Photo shows both layers",
+        "Recessed track",
+        "Blackout lining on the outer cloth"
+      ],
+      "included": [
+        "Sheer pair",
+        "Drape pair",
+        "Track carriers"
+      ],
+      "highlight": "Sheer plus taupe drape on a recessed bedroom track",
+      "dimensions": "Base 110 × 108 in",
+      "baseWidth": 110,
+      "baseHeight": 108,
+      "pricePerSqFt": 11,
+      "fabrics": [
+        "White sheer",
+        "Taupe blackout"
+      ],
+      "opennessOptions": [
+        "Sheer",
+        "Blackout"
+      ],
+      "controlMethods": [
+        "Hand draw",
+        "Optional motor"
+      ],
+      "tags": [
+        "drapery",
+        "sheer",
+        "blackout",
+        "bedroom"
+      ],
+      "complementaryTags": [
+        "shades",
+        "motorization",
+        "commercial"
+      ],
+      "image": "/media/catalog/layered-sheer.jpg"
+    },
+    {
+      "id": "sk-010",
+      "handle": "skugga-oat-linen-with-black-rod-10",
+      "currency": "USD",
+      "sku": "SK-0010",
+      "brand": "Skugga",
+      "financing": true,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": false,
+      "monthly": 22,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 842,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "This listing is manual. See Motorization for glass-wall and roller systems that photograph with motors in mind."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Oat Linen with Black Rod",
+      "description": "Oatmeal linen on a matte black rod with spherical finials, beige sectional, cane chair, gallery wall. Hardware is in the photo — this listing includes the rod set.",
+      "collection": "drapery",
+      "price": 780,
+      "productType": "Drapery and rod set",
+      "material": "Linen-look cloth, steel rod",
+      "color": "Oat and black",
+      "lightControl": "light-filtering",
+      "privacy": "medium",
+      "insulation": true,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": false,
+      "indoorOutdoor": "indoor",
+      "useCase": "home",
+      "mountType": "Wall rod",
+      "madeToMeasure": true,
+      "audiences": [
+        "Home",
+        "Living"
+      ],
+      "applications": [
+        "Living rooms",
+        "Rod-mount windows",
+        "Hardware-forward rooms"
+      ],
+      "intendedUsers": [
+        "Homeowners",
+        "Designers"
+      ],
+      "benefits": [
+        "Rod and finials match the photo",
+        "Cloth is oat linen-look",
+        "No invented brand of hardware"
+      ],
+      "included": [
+        "Panels",
+        "Black rod",
+        "Finials",
+        "Brackets",
+        "Rings"
+      ],
+      "highlight": "Oat linen on a black rod with round finials",
+      "dimensions": "Base 96 × 96 in plus 1.25 in rod",
+      "baseWidth": 96,
+      "baseHeight": 96,
+      "pricePerSqFt": 9,
+      "fabrics": [
+        "Oat linen-look"
+      ],
+      "opennessOptions": [
+        "Filter"
+      ],
+      "controlMethods": [
+        "Rings, hand draw"
+      ],
+      "tags": [
+        "drapery",
+        "hardware",
+        "rod",
+        "linen"
+      ],
+      "complementaryTags": [
+        "shades",
+        "blinds"
+      ],
+      "image": "/media/catalog/oat-drape.jpg"
+    },
+    {
+      "id": "sk-011",
+      "handle": "skugga-recessed-track-luxury-drape-11",
+      "currency": "USD",
+      "sku": "SK-0011",
+      "brand": "Skugga",
+      "financing": true,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": false,
+      "monthly": 61,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 2354,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "A motor add-on is available on this page. It is not included unless you select it."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Recessed Track Luxury Drape",
+      "description": "A marble-and-wood bedroom with white sheers in the center and charcoal panels at the sides, hung from a hidden ceiling track. Specified as a suite treatment, not a ready-made panel.",
+      "collection": "drapery",
+      "price": 2180,
+      "productType": "Recessed-track drapery",
+      "material": "Sheer and charcoal cloth",
+      "color": "White and charcoal",
+      "lightControl": "blackout",
+      "privacy": "high",
+      "insulation": true,
+      "blackout": true,
+      "motorized": false,
+      "motorizationAvailable": true,
+      "indoorOutdoor": "indoor",
+      "useCase": "both",
+      "mountType": "Recessed ceiling track",
+      "madeToMeasure": true,
+      "audiences": [
+        "Home",
+        "Hotel",
+        "Luxury residential"
+      ],
+      "applications": [
+        "Primary bedrooms",
+        "Hotel suites",
+        "Double-layer privacy"
+      ],
+      "intendedUsers": [
+        "Designers",
+        "Hospitality",
+        "Homeowners"
+      ],
+      "benefits": [
+        "Photo is this track and these two cloths",
+        "Motor optional",
+        "Quoted per opening if wider than base"
+      ],
+      "included": [
+        "Sheer",
+        "Charcoal panels",
+        "Recessed track",
+        "Carriers"
+      ],
+      "highlight": "Hidden track, sheer center, charcoal flanks",
+      "dimensions": "Base 140 × 108 in",
+      "baseWidth": 140,
+      "baseHeight": 108,
+      "pricePerSqFt": 14,
+      "fabrics": [
+        "White sheer",
+        "Charcoal blackout"
+      ],
+      "opennessOptions": [
+        "Sheer",
+        "Blackout"
+      ],
+      "controlMethods": [
+        "Hand draw",
+        "Motor + remote"
+      ],
+      "tags": [
+        "drapery",
+        "luxury",
+        "blackout",
+        "track",
+        "hotel"
+      ],
+      "complementaryTags": [
+        "commercial",
+        "motorization",
+        "shades"
+      ],
+      "image": "/media/catalog/luxury-track.jpg"
+    },
+    {
+      "id": "sk-012",
+      "handle": "skugga-frost-privacy-film-12",
+      "currency": "USD",
+      "sku": "SK-0012",
+      "brand": "Skugga",
+      "financing": false,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": false,
+      "monthly": 12,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 178,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "This listing is manual. See Motorization for glass-wall and roller systems that photograph with motors in mind."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Frost Privacy Film",
+      "description": "A white beadboard bath with a tall narrow window in frosted glass, plants on the sill. The photo is this privacy glazing — film or factory frost specified as a film kit for existing panes.",
+      "collection": "film",
+      "price": 165,
+      "productType": "Privacy window film",
+      "material": "Static-cling frost film",
+      "color": "Frost white",
+      "lightControl": "light-filtering",
+      "privacy": "high",
+      "insulation": false,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": false,
+      "indoorOutdoor": "indoor",
+      "useCase": "home",
+      "mountType": "Applied to glass",
+      "madeToMeasure": true,
+      "audiences": [
+        "Home",
+        "Bath"
+      ],
+      "applications": [
+        "Baths",
+        "Sidelights",
+        "Stair wells"
+      ],
+      "intendedUsers": [
+        "Homeowners",
+        "Landlords"
+      ],
+      "benefits": [
+        "Matches the frosted pane in the photo",
+        "Cut to size",
+        "No fabric in a wet room"
+      ],
+      "included": [
+        "Film",
+        "Squeegee",
+        "Trim guide"
+      ],
+      "highlight": "Frost film for a tall bath window",
+      "dimensions": "Base 24 × 48 in, cut to pane",
+      "baseWidth": 24,
+      "baseHeight": 48,
+      "pricePerSqFt": 14,
+      "fabrics": [
+        "Frost"
+      ],
+      "opennessOptions": [
+        "Opaque frost"
+      ],
+      "controlMethods": [
+        "None — applied"
+      ],
+      "tags": [
+        "film",
+        "privacy",
+        "bath",
+        "frost"
+      ],
+      "complementaryTags": [
+        "blinds",
+        "shades"
+      ],
+      "image": "/media/catalog/frost-film.jpg"
+    },
+    {
+      "id": "sk-013",
+      "handle": "skugga-motorized-glass-wall-system-13",
+      "currency": "USD",
+      "sku": "SK-0013",
+      "brand": "Skugga",
+      "financing": true,
+      "quoteOnly": true,
+      "inStock": true,
+      "featured": true,
+      "trending": false,
+      "monthly": 256,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "3–8 weeks, measured and quoted",
+      "installation": "Trade install quoted. Licensed electrical for motors is the buyer’s contractor.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 9936,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "The listing is specified as a motorized system. Controls are listed on the page."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Motorized Glass Wall System",
+      "description": "An open living room with floor-to-ceiling black-framed sliding glass, wood feature wall, and stone fireplace. Quoted as a motorized shade run for that glass — the photo is the opening, not a motor close-up.",
+      "collection": "motorization",
+      "price": 9200,
+      "productType": "Motorized shade system",
+      "material": "Aluminum cassettes, filter fabric, tubular motors",
+      "color": "Black frame, gray cloth",
+      "lightControl": "solar",
+      "privacy": "high",
+      "insulation": true,
+      "blackout": false,
+      "motorized": true,
+      "motorizationAvailable": true,
+      "indoorOutdoor": "indoor",
+      "useCase": "both",
+      "mountType": "Ceiling cassette",
+      "madeToMeasure": true,
+      "audiences": [
+        "Home",
+        "Architectural",
+        "Commercial lobby"
+      ],
+      "applications": [
+        "Sliding glass walls",
+        "Double-height rooms",
+        "Whole-house scenes"
+      ],
+      "intendedUsers": [
+        "Builders",
+        "Architects",
+        "Homeowners"
+      ],
+      "benefits": [
+        "Specified for the glass wall in the photo",
+        "Motors and hub quoted",
+        "No invented smart-home brand"
+      ],
+      "included": [
+        "Cassettes",
+        "Motors",
+        "Fabric",
+        "Remote",
+        "Hub placeholder until a platform is connected"
+      ],
+      "highlight": "Motorized run for a full sliding-glass wall",
+      "dimensions": "Quoted per elevation; base 240 × 108 in",
+      "baseWidth": 240,
+      "baseHeight": 108,
+      "pricePerSqFt": 28,
+      "fabrics": [
+        "Gray solar",
+        "Charcoal blackout"
+      ],
+      "opennessOptions": [
+        "3%",
+        "5%",
+        "Blackout"
+      ],
+      "controlMethods": [
+        "Remote",
+        "Wall switch",
+        "App placeholder"
+      ],
+      "tags": [
+        "motorization",
+        "smart",
+        "glass",
+        "architectural"
+      ],
+      "complementaryTags": [
+        "shades",
+        "drapery",
+        "commercial"
+      ],
+      "image": "/media/catalog/glass-wall.jpg"
+    },
+    {
+      "id": "sk-014",
+      "handle": "skugga-exterior-vertical-louvers-14",
+      "currency": "USD",
+      "sku": "SK-0014",
+      "brand": "Skugga",
+      "financing": true,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": false,
+      "monthly": 133,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 5184,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "A motor add-on is available on this page. It is not included unless you select it."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Exterior Vertical Louvers",
+      "description": "A two-story Nordic house at dusk: charcoal upper volume, white base, oak slat garage, and black vertical fins on the tall windows. The photo is this facade shading — not an interior blind.",
+      "collection": "exterior",
+      "price": 4800,
+      "productType": "Exterior vertical louver",
+      "material": "Powder-coated aluminum",
+      "color": "Charcoal",
+      "lightControl": "solar",
+      "privacy": "high",
+      "insulation": true,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": true,
+      "indoorOutdoor": "outdoor",
+      "useCase": "both",
+      "mountType": "Facade fins",
+      "madeToMeasure": true,
+      "audiences": [
+        "Architectural",
+        "New build"
+      ],
+      "applications": [
+        "Street elevations",
+        "West glass",
+        "Privacy from the drive"
+      ],
+      "intendedUsers": [
+        "Architects",
+        "Builders"
+      ],
+      "benefits": [
+        "Photo is this house and these fins",
+        "Motor optional",
+        "Finish matches charcoal cladding"
+      ],
+      "included": [
+        "Louver blades",
+        "Frames",
+        "Anchors",
+        "Finish sample"
+      ],
+      "highlight": "Charcoal vertical fins on a dusk facade",
+      "dimensions": "Quoted per window bank; base 48 × 96 in × 4",
+      "baseWidth": 192,
+      "baseHeight": 96,
+      "pricePerSqFt": 22,
+      "fabrics": [
+        "N/A — metal"
+      ],
+      "opennessOptions": [
+        "Fixed angle",
+        "Operable quote"
+      ],
+      "controlMethods": [
+        "Fixed",
+        "Optional motor"
+      ],
+      "tags": [
+        "exterior",
+        "louver",
+        "architectural",
+        "privacy"
+      ],
+      "complementaryTags": [
+        "screens",
+        "motorization",
+        "film"
+      ],
+      "image": "/media/catalog/exterior-louver.jpg"
+    },
+    {
+      "id": "sk-015",
+      "handle": "skugga-perforated-metal-screens-15",
+      "currency": "USD",
+      "sku": "SK-0015",
+      "brand": "Skugga",
+      "financing": true,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": false,
+      "monthly": 100,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 3888,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "This listing is manual. See Motorization for glass-wall and roller systems that photograph with motors in mind."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Perforated Metal Screens",
+      "description": "Black perforated shutters folded proud of an upper story, white ground floor, honey wood door, dusk. Privacy and solar control as a screen — the photo is this metalwork.",
+      "collection": "screens",
+      "price": 3600,
+      "productType": "Perforated metal window screen",
+      "material": "Perforated aluminum",
+      "color": "Black",
+      "lightControl": "solar",
+      "privacy": "high",
+      "insulation": false,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": false,
+      "indoorOutdoor": "outdoor",
+      "useCase": "both",
+      "mountType": "Facade hinges or slides",
+      "madeToMeasure": true,
+      "audiences": [
+        "Architectural",
+        "Street-facing"
+      ],
+      "applications": [
+        "Upper bedrooms",
+        "Street privacy",
+        "Solar shading"
+      ],
+      "intendedUsers": [
+        "Architects",
+        "Builders"
+      ],
+      "benefits": [
+        "Photo shows the folded screens and interior glow",
+        "Cut to opening",
+        "No invented coating brand"
+      ],
+      "included": [
+        "Screen panels",
+        "Hinges or tracks",
+        "Anchors"
+      ],
+      "highlight": "Folded black perforated screens at dusk",
+      "dimensions": "Quoted per bay; base 36 × 72 in × 3",
+      "baseWidth": 108,
+      "baseHeight": 72,
+      "pricePerSqFt": 26,
+      "fabrics": [
+        "N/A — metal"
+      ],
+      "opennessOptions": [
+        "Perforated"
+      ],
+      "controlMethods": [
+        "Manual fold"
+      ],
+      "tags": [
+        "screens",
+        "exterior",
+        "metal",
+        "privacy"
+      ],
+      "complementaryTags": [
+        "exterior",
+        "film",
+        "motorization"
+      ],
+      "image": "/media/catalog/metal-screen.jpg"
+    },
+    {
+      "id": "sk-016",
+      "handle": "skugga-office-glass-partition-shading-16",
+      "currency": "USD",
+      "sku": "SK-0016",
+      "brand": "Skugga",
+      "financing": true,
+      "quoteOnly": true,
+      "inStock": true,
+      "featured": true,
+      "trending": false,
+      "monthly": 178,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "3–8 weeks, measured and quoted",
+      "installation": "Trade install quoted. Licensed electrical for motors is the buyer’s contractor.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 6912,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "A motor add-on is available on this page. It is not included unless you select it."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Office Glass Partition Shading",
+      "description": "A charcoal commercial interior with a long glass-walled corridor, wood shelf, and black kitchen. Quoted as privacy shades or film for those partitions — the photo is this floor, not a single roller.",
+      "collection": "commercial",
+      "price": 6400,
+      "productType": "Commercial partition shading",
+      "material": "Filter fabric or film, as quoted",
+      "color": "Charcoal and gray",
+      "lightControl": "light-filtering",
+      "privacy": "high",
+      "insulation": false,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": true,
+      "indoorOutdoor": "indoor",
+      "useCase": "professional",
+      "mountType": "Headrail on glass or mullion",
+      "madeToMeasure": true,
+      "audiences": [
+        "Office",
+        "Studio",
+        "Trade"
+      ],
+      "applications": [
+        "Glass offices",
+        "Corridors",
+        "Meeting rooms"
+      ],
+      "intendedUsers": [
+        "Facility managers",
+        "Architects"
+      ],
+      "benefits": [
+        "Photo is this corridor",
+        "Shade or film quoted after measure",
+        "Motors optional on long runs"
+      ],
+      "included": [
+        "Site measure",
+        "Shades or film as specified",
+        "Install quote"
+      ],
+      "highlight": "Shading for a glass office corridor",
+      "dimensions": "Quoted per elevation",
+      "baseWidth": 240,
+      "baseHeight": 108,
+      "pricePerSqFt": 18,
+      "fabrics": [
+        "Gray filter",
+        "Frost film"
+      ],
+      "opennessOptions": [
+        "5%",
+        "Frost"
+      ],
+      "controlMethods": [
+        "Chain",
+        "Motor"
+      ],
+      "tags": [
+        "commercial",
+        "office",
+        "privacy",
+        "partition"
+      ],
+      "complementaryTags": [
+        "shades",
+        "film",
+        "motorization"
+      ],
+      "image": "/media/catalog/office-glass.jpg"
+    },
+    {
+      "id": "sk-017",
+      "handle": "skugga-hotel-layered-suite-treatment-17",
+      "currency": "USD",
+      "sku": "SK-0017",
+      "brand": "Skugga",
+      "financing": true,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": true,
+      "monthly": 53,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 2041,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "A motor add-on is available on this page. It is not included unless you select it."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Hotel Layered Suite Treatment",
+      "description": "A gray hotel bedroom with charcoal drapes, a pale roller on the upper glass, and a city view. Layered hospitality spec — drape plus shade — matching this suite photo.",
+      "collection": "commercial",
+      "price": 1890,
+      "productType": "Hospitality drape and shade",
+      "material": "Contract drape and filter shade",
+      "color": "Charcoal and pale gray",
+      "lightControl": "blackout",
+      "privacy": "high",
+      "insulation": true,
+      "blackout": true,
+      "motorized": false,
+      "motorizationAvailable": true,
+      "indoorOutdoor": "indoor",
+      "useCase": "professional",
+      "mountType": "Recessed track plus cassette",
+      "madeToMeasure": true,
+      "audiences": [
+        "Hotel",
+        "Serviced apartment"
+      ],
+      "applications": [
+        "Guest rooms",
+        "Suites",
+        "City-view glass"
+      ],
+      "intendedUsers": [
+        "Hotel FF&E",
+        "Developers"
+      ],
+      "benefits": [
+        "Photo is this layered suite",
+        "Contract cloth",
+        "Repeatable per key"
+      ],
+      "included": [
+        "Drapes",
+        "Roller",
+        "Track",
+        "Cassette"
+      ],
+      "highlight": "Charcoal drape plus pale roller in a city suite",
+      "dimensions": "Base 120 × 108 in",
+      "baseWidth": 120,
+      "baseHeight": 108,
+      "pricePerSqFt": 13,
+      "fabrics": [
+        "Charcoal blackout",
+        "Pale filter"
+      ],
+      "opennessOptions": [
+        "Blackout",
+        "Filter"
+      ],
+      "controlMethods": [
+        "Hand draw",
+        "Optional motor"
+      ],
+      "tags": [
+        "commercial",
+        "hotel",
+        "drapery",
+        "shades"
+      ],
+      "complementaryTags": [
+        "drapery",
+        "shades",
+        "motorization"
+      ],
+      "image": "/media/catalog/hotel-layered.jpg"
+    },
+    {
+      "id": "sk-018",
+      "handle": "skugga-striped-glass-awning-18",
+      "currency": "USD",
+      "sku": "SK-0018",
+      "brand": "Skugga",
+      "financing": true,
+      "quoteOnly": false,
+      "inStock": true,
+      "featured": true,
+      "trending": false,
+      "monthly": 58,
+      "warrantyYears": 2,
+      "reviewsPlaceholder": "Customer reviews will appear here once submitted. Skugga does not publish invented ratings or testimonials.",
+      "leadTime": "Ships in 7–18 business days, or made to measure",
+      "installation": "Inside or outside mount per the order. Motors need a dedicated circuit or battery pack as specified.",
+      "shipping": "Contiguous U.S. Small cartons ship parcel. Large tracks and glass systems are freight.",
+      "replacementParts": "Slats, fabrics, motors, chains, and brackets stocked as listed — placeholder until warehouse is live.",
+      "compareAtPrice": 2268,
+      "faqs": [
+        {
+          "q": "Is this made to measure?",
+          "a": "Yes. Enter width and height on the product page. The price scales with area from the listed base size."
+        },
+        {
+          "q": "Can I motorize it?",
+          "a": "This listing is manual. See Motorization for glass-wall and roller systems that photograph with motors in mind."
+        },
+        {
+          "q": "Do you install?",
+          "a": "Trade partners and in-house crews are quoted. Skugga does not list invented installer certifications on this site."
+        }
+      ],
+      "title": "Skugga Striped Glass Awning",
+      "description": "A modern facade with white sheers in the upper window and a flat glass canopy striped black and clear. Exterior shading as architecture — the photo is this canopy, not a retractable patio cloth.",
+      "collection": "exterior",
+      "price": 2100,
+      "productType": "Glass canopy awning",
+      "material": "Laminated glass, powder-coated brackets",
+      "color": "Black stripe on clear",
+      "lightControl": "solar",
+      "privacy": "low",
+      "insulation": false,
+      "blackout": false,
+      "motorized": false,
+      "motorizationAvailable": false,
+      "indoorOutdoor": "outdoor",
+      "useCase": "both",
+      "mountType": "Facade brackets",
+      "madeToMeasure": true,
+      "audiences": [
+        "Architectural",
+        "Retail",
+        "Residence"
+      ],
+      "applications": [
+        "Entries",
+        "Shopfronts",
+        "Upper-window solar cut"
+      ],
+      "intendedUsers": [
+        "Architects",
+        "Builders"
+      ],
+      "benefits": [
+        "Photo is this striped glass canopy",
+        "Quoted per projection",
+        "Sheers above are a separate drapery SKU"
+      ],
+      "included": [
+        "Glass panels",
+        "Brackets",
+        "Anchors",
+        "Engineering placeholder"
+      ],
+      "highlight": "Black-and-clear striped glass canopy",
+      "dimensions": "Base 120 × 36 in projection",
+      "baseWidth": 120,
+      "baseHeight": 36,
+      "pricePerSqFt": 42,
+      "fabrics": [
+        "N/A — glass"
+      ],
+      "opennessOptions": [
+        "Fixed"
+      ],
+      "controlMethods": [
+        "Fixed"
+      ],
+      "tags": [
+        "exterior",
+        "awning",
+        "glass",
+        "architectural"
+      ],
+      "complementaryTags": [
+        "drapery",
+        "screens",
+        "film"
+      ],
+      "image": "/media/catalog/awning.jpg"
+    }
+  ]
+}
